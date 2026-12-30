@@ -23,6 +23,11 @@ export const metadata: Metadata = {
     "Enterprise Software",
     "Automotive OEM",
   ],
+  icons: {
+    icon: "/focus-engineering-logo.png",
+    shortcut: "/focus-engineering-logo.png",
+    apple: "/focus-engineering-logo.png",
+  },
 };
 
 export default function RootLayout({
